@@ -1,0 +1,32 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Collaborative Canvas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="topbar">
+    <input id="room" placeholder="room id" value="main" />
+    <input id="name" placeholder="your name" value="User" />
+    <button id="join">Join</button>
+    <div id="users"></div>
+    <button id="undo">Undo</button>
+    <button id="redo">Redo</button>
+    <input type="color" id="color" value="#000000"/>
+    <input id="width" type="range" min="1" max="40" value="4"/>
+    <button id="addVideo">Add Video from OneDrive</button>
+  </div>
+  <div id="canvasWrap">
+    <canvas id="committed"></canvas>
+    <canvas id="temp"></canvas>
+  </div>
+
+  <script src="https://js.live.net/v7.2/OneDrive.js"></script>
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="websocket.js"></script>
+  <script src="canvas.js"></script>
+  <script src="video-handler.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
